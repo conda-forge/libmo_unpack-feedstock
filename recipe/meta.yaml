@@ -12,7 +12,7 @@ source:
     - tests_cmakelist.patch
 
 build:
-  number: 1001
+  number: 1002
   skip: True  # [win]
 
 requirements:
@@ -20,6 +20,7 @@ requirements:
     - cmake
     - {{ compiler('c') }}
     - {{ compiler('cxx') }}
+    - {{ stdlib("c") }}
   host:
     - check
 
@@ -29,7 +30,7 @@ test:
 
 about:
   home: https://github.com/SciTools/libmo_unpack
-  license: BSD 3-Clause
+  license: BSD-3-Clause
   license_file: LICENSE
 
   summary: 'Met Office PP/FieldsFile compression schemes.'
