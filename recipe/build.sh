@@ -12,7 +12,7 @@ export CFLAGS="-std=gnu99 $CFLAGS"
 
 mkdir build && cd build
 
-cmake -D CMAKE_INSTALL_PREFIX=$PREFIX \
+cmake ${CMAKE_ARGS} -D CMAKE_INSTALL_PREFIX=$PREFIX \
       -D CMAKE_INSTALL_LIBDIR:PATH=$PREFIX/lib \
       -D CMAKE_POLICY_VERSION_MINIMUM=3.5 \
       $SRC_DIR
